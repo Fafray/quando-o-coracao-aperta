@@ -202,7 +202,7 @@ footer a{color:var(--sun)}
 
 <script>
 // Cole aqui o link de pagamento da Hotmart (https://pay.hotmart.com/...)
-var CHECKOUT='https://pay.hotmart.com/K108806973D';
+var CHECKOUT='https://pay.hotmart.com/K108806973D?checkoutMode=10';
 document.querySelectorAll('.buy').forEach(function(a){
   if(CHECKOUT){a.href=CHECKOUT;return}
   a.addEventListener('click',function(ev){ev.preventDefault();document.getElementById('note').textContent='Prévia: falta colar o link de pagamento.'})
