@@ -3,73 +3,160 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vivendo da Bíblia: materiais</title>
-<meta name="description" content="Livro de orações e baralho bíblico para crianças.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Crimson+Text:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;600;800&display=swap">
+<title>Vivendo da Bíblia: orações para a hora difícil e baralho bíblico para crianças</title>
+<meta name="description" content="Livro com 40 orações bíblicas e baralho com 40 cartas ilustradas para conversar com as crianças. Arquivos digitais em PDF.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Crimson+Text:ital,wght@0,400;0,700;1,400&family=Luckiest+Guy&family=Montserrat:wght@400;600;800;900&display=swap">
 <style>
 :root{--night:#0e1440;--navy:#1d2456;--sun:#ffc93c;--paper:#faf6ec;--ink:#2c2a33;--green:#1f9d55}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font:400 19px/1.6 "Crimson Text",Georgia,serif}
-h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.15;text-wrap:balance}
-h1{font-size:clamp(2.1rem,8vw,3.4rem)}
-h2{font-size:clamp(1.8rem,6vw,2.5rem);margin-bottom:16px}
-h3,.btn,.kicker,.bar,.chip,summary,.price{font-family:Montserrat,system-ui,sans-serif}
+body{background:var(--paper);color:var(--ink);font:400 19px/1.55 "Crimson Text",Georgia,serif;overflow-x:hidden}
 img{max-width:100%;display:block}
-.bar{background:var(--sun);color:var(--night);text-align:center;font-weight:800;font-size:.8rem;padding:9px 16px}
-section{padding:54px 20px}
-.wrap{max-width:720px;margin:0 auto}
-.center{text-align:center}
-.dark{background:radial-gradient(circle at 70% 0,#3b4a9a,var(--navy) 55%,var(--night));color:#fff}
-.dark h2 em,h1 em{font-style:normal;color:var(--sun)}
-.kicker{color:var(--sun);font-weight:800;letter-spacing:.35em;font-size:.72rem;margin-bottom:14px}
-.sub{font-size:1.25rem;margin:14px auto 0;max-width:30em}
-.hero{position:relative;max-width:440px;margin:26px auto;border-radius:20px;overflow:hidden;box-shadow:0 18px 50px #0008}
-.hero img{width:100%;animation:breathe 9s ease-in-out infinite alternate}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(215deg,transparent 30%,#ffc93c40 52%,transparent 70%);animation:glow 4s ease-in-out infinite alternate}
-@keyframes breathe{to{transform:scale(1.045)}}
-@keyframes glow{from{opacity:.15}to{opacity:1}}
-.btn{display:inline-block;background:var(--green);color:#fff;font-weight:800;font-size:1.1rem;text-decoration:none;border:0;border-radius:12px;padding:17px 34px;box-shadow:0 5px 0 #136b39;cursor:pointer}
-.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #136b39}
-.btn:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-.small{font:400 .82rem/1.5 Montserrat,sans-serif;opacity:.8;margin-top:14px}
-.pains{list-style:none;display:grid;gap:10px;margin:22px 0}
-.pains li{background:#fff;border-left:6px solid var(--c,#3a4b99);border-radius:8px;padding:12px 18px;text-align:left;box-shadow:0 2px 10px #0000000d}
-.sample{background:#fff;border-radius:16px;padding:26px 22px;margin-top:22px;text-align:left;box-shadow:0 10px 34px #0000001a;border-top:7px solid #3a4b99}
-.sample h3{color:var(--navy);margin-bottom:10px}
-.sample .v{font-style:italic;border-left:4px solid #3a4b99;padding-left:14px;margin-bottom:16px}
-.sample .f{background:var(--navy);color:#fff;border-radius:10px;padding:14px 16px;margin-top:18px;font:600 .9rem/1.5 Montserrat,sans-serif}
-.pages{display:grid;grid-template-columns:minmax(0,320px);justify-content:center;gap:28px;margin-top:24px}
-@media (min-width:620px){.pages{grid-template-columns:repeat(2,minmax(0,300px))}}
-.pages img{width:100%;border-radius:10px;box-shadow:0 8px 24px #00000030}
-figcaption{font:600 .8rem Montserrat,sans-serif;margin-top:10px}
-.themes{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:22px;text-align:left}
-.theme{background:var(--c);color:#fff;border-radius:14px;padding:16px 18px}
-.theme h3{font-size:1rem;margin-bottom:4px}
-.theme p{font-size:1rem;line-height:1.45;opacity:.95}
-.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}
-.chip{background:#fff;border:2px solid var(--navy);border-radius:99px;padding:8px 18px;font-weight:600;font-size:.88rem}
-.offer{background:#fff;color:var(--ink);border-radius:22px;max-width:430px;margin:24px auto 0;padding:28px 22px;border:4px solid var(--sun)}
-.offer img{width:210px;margin:0 auto 18px;border-radius:12px}
-.offer ul{list-style:none;text-align:left;display:grid;gap:8px;margin:12px 0}
-.offer li{padding-left:28px;position:relative}
-.offer li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
-.price{font-weight:800;font-size:3.2rem;color:var(--navy);line-height:1.2}
-.offer .btn{width:100%}
-.format{font:600 .85rem/1.5 Montserrat,sans-serif;color:var(--navy);margin:6px 0}
-.note{min-height:1.4em;font:600 .85rem Montserrat,sans-serif;color:#b8402c;margin-top:12px}
-.badge{width:120px;height:120px;border-radius:50%;background:var(--sun);border:5px dashed var(--navy);margin:0 auto 18px;display:grid;place-content:center;font:400 2.4rem/1 Anton,sans-serif;color:var(--navy);text-align:center}
-.badge small{font:800 .65rem Montserrat,sans-serif}
-details{background:#fff;border-radius:12px;padding:14px 18px;margin-top:12px;box-shadow:0 2px 10px #0000000d}
-summary{cursor:pointer;font-weight:600;font-size:.95rem}
-details p{margin-top:8px}
-footer{background:var(--night);color:#fff;text-align:center;padding:30px 20px;font:400 .8rem/1.8 Montserrat,sans-serif}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.14;text-wrap:balance}
+h1{font-size:clamp(2.3rem,9vw,3.8rem)}
+h2{font-size:clamp(2rem,7vw,2.9rem)}
+section{padding:54px 20px;text-align:center}
+.wrap{max-width:880px;margin:0 auto}
+.kicker{display:inline-block;background:var(--sun);color:var(--night);font:900 .68rem Montserrat,sans-serif;letter-spacing:.3em;padding:7px 12px 7px 16px;border-radius:99px}
+.hero{background:radial-gradient(circle at 50% 12%,#5568c8,var(--navy) 52%,var(--night));color:#fff;padding-top:34px}
+.hero h1{margin:18px 0 10px}.hero h1 em{display:block;font-style:normal;color:var(--sun)}
+.hero p{max-width:28em;margin:0 auto;font-size:1.2rem}
+.fan{display:flex;justify-content:center;align-items:center;margin:34px 0 30px}
+.fan img{width:min(44vw,270px);border-radius:16px;border:4px solid #fff;box-shadow:0 18px 40px #0009}
+.fan img:first-child{transform:rotate(-7deg) translateX(10px);animation:a 5s ease-in-out infinite alternate}
+.fan img:last-child{transform:rotate(7deg) translateX(-10px);animation:b 5s ease-in-out infinite alternate}
+@keyframes a{to{transform:rotate(-4deg) translate(10px,-8px)}}
+@keyframes b{from{transform:rotate(7deg) translate(-10px,-8px)}to{transform:rotate(4deg) translateX(-10px)}}
+.choose{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));max-width:640px;margin:0 auto}
+.choose a{display:block;text-decoration:none;color:var(--night);background:#fff;border-radius:16px;padding:16px 18px;font:800 1rem/1.35 Montserrat,sans-serif;box-shadow:0 6px 0 var(--c)}
+.choose small{display:block;font:900 .66rem Montserrat,sans-serif;letter-spacing:.2em;color:var(--c);margin-bottom:5px}
+.choose a:active{transform:translateY(4px);box-shadow:0 2px 0 var(--c)}
+.label{font:900 .72rem Montserrat,sans-serif;letter-spacing:.28em;color:var(--c);margin-bottom:10px}
+.lead{max-width:30em;margin:14px auto 0;font-size:1.2rem}
+.strip{display:flex;justify-content:center;align-items:flex-start;gap:12px;margin:30px 0 8px}
+.strip img{width:min(29vw,240px);border-radius:10px;box-shadow:0 10px 28px #00000040}
+.strip img:nth-child(1){transform:rotate(-4deg) translateY(14px)}.strip img:nth-child(3){transform:rotate(4deg) translateY(14px)}.strip img:nth-child(2){position:relative;z-index:1}
+.list{list-style:none;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin:34px 0 26px;text-align:left}
+.list li{background:#fff;color:var(--ink);border-radius:12px;padding:14px 16px;border-left:6px solid var(--c);box-shadow:0 3px 12px #0000000f}
+.list b{display:block;font:800 .92rem Montserrat,sans-serif;color:var(--navy)}
+.buy{max-width:430px;margin:0 auto;background:#fff;color:var(--ink);border:4px solid var(--sun);border-radius:22px;padding:24px 20px;box-shadow:0 16px 40px #0000001f}
+.price{font:900 3rem/1.15 Montserrat,sans-serif;color:var(--navy)}
+.how{font:600 .82rem/1.5 Montserrat,sans-serif;margin:4px 0 16px}
+.btn{display:block;background:var(--green);color:#fff;text-decoration:none;font:900 1.08rem Montserrat,sans-serif;border-radius:13px;padding:17px 20px;box-shadow:0 6px 0 #136b39}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #136b39}
+.more{display:inline-block;margin-top:18px;font:800 .9rem Montserrat,sans-serif;color:var(--navy)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+#livro{--c:#3a4b99}
+#baralho{--c:#c65a2c;background:#ffe9b8 radial-gradient(#f0cf80 1.5px,transparent 2px) 0 0/24px 24px}
+#baralho h2{font-family:"Luckiest Guy",Anton,sans-serif;color:var(--navy)}
+.steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:28px}
+.steps div{background:#fff;border-radius:16px;padding:20px 16px;box-shadow:0 3px 14px #0000000f}
+.steps u{display:grid;place-items:center;width:44px;height:44px;margin:0 auto 10px;border-radius:50%;background:var(--navy);color:var(--sun);text-decoration:none;font:900 1.1rem Montserrat,sans-serif}
+.steps b{display:block;font:800 .95rem Montserrat,sans-serif;margin-bottom:4px}
+.badge{width:118px;height:118px;border-radius:50%;background:var(--sun);border:5px dashed var(--navy);margin:0 auto 16px;display:grid;place-content:center;font:400 2.4rem/1 Anton,sans-serif;color:var(--navy)}
+.badge small{font:900 .62rem Montserrat,sans-serif}
+details{background:#fff;border-radius:12px;padding:15px 18px;margin-top:12px;text-align:left;box-shadow:0 2px 10px #0000000d}
+summary{cursor:pointer;font:600 .95rem Montserrat,sans-serif}details p{margin-top:8px}
+footer{background:var(--night);color:#fff;text-align:center;padding:32px 20px;font:400 .82rem/1.9 Montserrat,sans-serif}
 footer a{color:var(--sun)}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero img,.hero::after{animation:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fan img{animation:none!important}}
 </style>
-<style>.prods{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px;margin-top:30px}.prod{display:flex;flex-direction:column;align-items:center;gap:10px;background:#fff;color:var(--ink);text-decoration:none;border-radius:20px;padding:20px;border:4px solid var(--sun)}.prod img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}.prod h2{font-size:1.6rem;margin:0;color:var(--navy)}.prod .tag{font:800 .72rem Montserrat,sans-serif;letter-spacing:.2em;color:#b8402c}.prod p{flex:1}.prod strong{font:800 1.8rem Montserrat,sans-serif;color:var(--navy)}.prod .btn{width:100%}</style>
 </head>
 <body>
-<section class="dark center" style="min-height:100vh"><div class="wrap"><p class="kicker">VIVENDO DA BÍBLIA</p><h1>A Bíblia <em>na vida de verdade</em></h1><p class="sub">Escolha o material para o seu momento.</p><div class="prods"><a class="prod" href="livro/"><img src="livro/img/capa.jpg" alt="Quando o Coração Aperta"><span class="tag">PARA VOCÊ</span><h2>Quando o Coração Aperta</h2><p>40 orações bíblicas para a hora difícil.</p><strong>R$ 17,90</strong><span class="btn">VER O LIVRO</span></a><a class="prod" href="baralho/"><img src="baralho/img/capa.jpg" alt="E agora, o que Deus pede?"><span class="tag">PARA AS CRIANÇAS</span><h2>E agora, o que Deus pede?</h2><p>40 cartas ilustradas para conversar sobre a Bíblia.</p><strong>R$ 18,90</strong><span class="btn">VER O BARALHO</span></a></div></div></section><footer>Vivendo da Bíblia · <a href="https://www.instagram.com/vivendodabiblia/">@vivendodabiblia</a></footer>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="kicker">VIVENDO DA BÍBLIA</span>
+    <h1>A Bíblia <em>na vida de verdade</em></h1>
+    <p>Para a noite em que faltam palavras e para a conversa com as crianças que você não sabe como começar.</p>
+    <div class="fan">
+      <img src="livro/img/capa.jpg" alt="Capa do livro Quando o Coração Aperta">
+      <img src="baralho/img/capa.jpg" alt="Capa do baralho E agora, o que Deus pede?">
+    </div>
+    <nav class="choose" aria-label="Escolha o material">
+      <a href="#livro" style="--c:#3a4b99"><small>PARA VOCÊ</small>Estou passando por um momento difícil</a>
+      <a href="#baralho" style="--c:#c65a2c"><small>PARA AS CRIANÇAS</small>Quero conversar sobre a Bíblia com elas</a>
+    </nav>
+  </div>
+</section>
+
+<section id="livro">
+  <div class="wrap">
+    <p class="label">LIVRO DE ORAÇÕES</p>
+    <h2>Quando o Coração Aperta</h2>
+    <p class="lead">40 orações bíblicas para quando a cabeça não para, a casa está em guerra ou a saudade volta.</p>
+    <div class="strip">
+      <img src="livro/img/sumario.jpg" alt="Sumário do livro">
+      <img src="livro/img/oracao.jpg" alt="Página de uma oração">
+      <img src="livro/img/capitulo.jpg" alt="Abertura de um capítulo">
+    </div>
+    <ul class="list">
+      <li><b>Vá direto à sua dor</b>Ansiedade, casamento, coração partido, culpa, silêncio de Deus, família, filhos e luto.</li>
+      <li><b>Passagem, oração e frase</b>Uma página por oração, para ler com calma e levar durante o dia.</li>
+      <li><b>Espaço para a sua oração</b>8 páginas pautadas para escrever com as suas palavras.</li>
+    </ul>
+    <div class="buy">
+      <p class="price">R$ 17,90</p>
+      <p class="how">PDF de 60 páginas · Pix, cartão ou boleto</p>
+      <a class="btn" href="https://pay.hotmart.com/K108806973D">QUERO O LIVRO</a>
+    </div>
+    <a class="more" href="livro/">Ler uma oração antes de comprar →</a>
+  </div>
+</section>
+
+<section id="baralho">
+  <div class="wrap">
+    <p class="label">BARALHO PARA CRIANÇAS</p>
+    <h2>E agora, o que Deus pede?</h2>
+    <p class="lead">40 cartas ilustradas: a criança vê a situação, escolhe entre A e B e explica o porquê.</p>
+    <div class="strip">
+      <img src="baralho/img/carta1.jpg" alt="Carta Só mais um pouquinho">
+      <img src="baralho/img/carta3.jpg" alt="Carta A minha bicicleta">
+      <img src="baralho/img/carta4.jpg" alt="Carta Segredo com estranho">
+    </div>
+    <ul class="list">
+      <li><b>Situações que ela conhece</b>Em casa, na escola, com os amigos, no coração e nas telas.</li>
+      <li><b>Bíblia e oração em cada carta</b>O que Deus ensina e uma oração curta para fazerem juntos.</li>
+      <li><b>Com caixinha para montar</b>Vem com instruções de impressão e o molde da caixa.</li>
+    </ul>
+    <div class="buy">
+      <p class="price">R$ 18,90</p>
+      <p class="how">PDF para imprimir · Pix, cartão ou boleto</p>
+      <a class="btn" href="https://pay.hotmart.com/M108807464M">QUERO O BARALHO</a>
+    </div>
+    <a class="more" href="baralho/">Ver as cartas de perto →</a>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Como você recebe</h2>
+    <div class="steps">
+      <div><u>1</u><b>Escolha e pague</b>O pagamento é feito na Hotmart.</div>
+      <div><u>2</u><b>Receba por e-mail</b>O acesso chega assim que o pagamento é confirmado.</div>
+      <div><u>3</u><b>Use do seu jeito</b>Leia no celular ou imprima em casa.</div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#f2e9d4">
+  <div class="wrap">
+    <div class="badge">7<small>DIAS DE<br>GARANTIA</small></div>
+    <h2>Veja com calma</h2>
+    <p class="lead">Se o material não for para você, peça o reembolso pela Hotmart em até 7 dias depois da compra.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="max-width:720px">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>São produtos físicos?</summary><p>Não. São arquivos em PDF. Nada é enviado pelos Correios.</p></details>
+    <details><summary>Posso comprar os dois?</summary><p>Pode. Cada um tem o seu botão e é uma compra separada.</p></details>
+    <details><summary>Como imprimo o baralho?</summary><p>Em cartolina branca ou papel offset A4, de 180 a 240 g/m². O arquivo explica o passo a passo.</p></details>
+    <details><summary>É de alguma igreja específica?</summary><p>Não representa uma denominação. As passagens são paráfrases em linguagem atual; para estudo, consulte a sua Bíblia.</p></details>
+  </div>
+</section>
+
+<footer>Vivendo da Bíblia · <a href="https://www.instagram.com/vivendodabiblia/">@vivendodabiblia</a><br>Materiais digitais de apoio devocional.</footer>
 </body>
 </html>
