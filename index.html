@@ -21,16 +21,18 @@ section{padding:54px 20px;text-align:center}
 .hero{background:radial-gradient(circle at 50% 12%,#5568c8,var(--navy) 52%,var(--night));color:#fff;padding-top:34px}
 .hero h1{margin:18px 0 10px}.hero h1 em{display:block;font-style:normal;color:var(--sun)}
 .hero p{max-width:28em;margin:0 auto;font-size:1.2rem}
-.fan{display:flex;justify-content:center;align-items:center;margin:34px 0 30px}
-.fan img{width:min(44vw,270px);border-radius:16px;border:4px solid #fff;box-shadow:0 18px 40px #0009}
-.fan img:first-child{transform:rotate(-7deg) translateX(10px);animation:a 5s ease-in-out infinite alternate}
-.fan img:last-child{transform:rotate(7deg) translateX(-10px);animation:b 5s ease-in-out infinite alternate}
-@keyframes a{to{transform:rotate(-4deg) translate(10px,-8px)}}
-@keyframes b{from{transform:rotate(7deg) translate(-10px,-8px)}to{transform:rotate(4deg) translateX(-10px)}}
-.choose{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));max-width:640px;margin:0 auto}
-.choose a{display:block;text-decoration:none;color:var(--night);background:#fff;border-radius:16px;padding:16px 18px;font:800 1rem/1.35 Montserrat,sans-serif;box-shadow:0 6px 0 var(--c)}
-.choose small{display:block;font:900 .66rem Montserrat,sans-serif;letter-spacing:.2em;color:var(--c);margin-bottom:5px}
-.choose a:active{transform:translateY(4px);box-shadow:0 2px 0 var(--c)}
+.top{max-width:900px;margin:0 auto}
+.prods{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));margin-top:46px}
+.prod{position:relative;display:flex;flex-direction:column;background:#fff;color:var(--ink);border-radius:24px;padding:24px 20px 18px;border-top:9px solid var(--c);box-shadow:0 22px 50px #0007;transition:transform .25s}
+.prod:hover{transform:translateY(-6px)}
+.prod .tag{position:absolute;top:-22px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--c);color:#fff;border-radius:99px;padding:6px 16px;font:900 .68rem Montserrat,sans-serif;letter-spacing:.2em;border:3px solid #fff}
+.prod img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px}
+.prod h2{font-size:1.9rem;color:var(--navy);margin:16px 0 4px}
+.hero .prod p{font-size:1.12rem}
+.prod ul{list-style:none;text-align:left;margin:14px 0;flex:1;display:grid;gap:7px;align-content:start;font-size:1.05rem;line-height:1.35}
+.prod li{position:relative;padding-left:28px}.prod li::before{content:"✓";position:absolute;left:2px;color:var(--green);font-weight:700}
+.hero .prod .price{font:900 2.5rem/1.2 Montserrat,sans-serif;margin-bottom:10px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;margin-top:30px;font:600 .85rem Montserrat,sans-serif}
 .label{font:900 .72rem Montserrat,sans-serif;letter-spacing:.28em;color:var(--c);margin-bottom:10px}
 .lead{max-width:30em;margin:14px auto 0;font-size:1.2rem}
 .strip{display:flex;justify-content:center;align-items:flex-start;gap:12px;margin:30px 0 8px}
@@ -59,24 +61,39 @@ details{background:#fff;border-radius:12px;padding:15px 18px;margin-top:12px;tex
 summary{cursor:pointer;font:600 .95rem Montserrat,sans-serif}details p{margin-top:8px}
 footer{background:var(--night);color:#fff;text-align:center;padding:32px 20px;font:400 .82rem/1.9 Montserrat,sans-serif}
 footer a{color:var(--sun)}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fan img{animation:none!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.prod{transition:none}}
 </style>
 </head>
 <body>
 
 <section class="hero">
-  <div class="wrap">
+  <div class="top">
     <span class="kicker">VIVENDO DA BÍBLIA</span>
     <h1>A Bíblia <em>na vida de verdade</em></h1>
     <p>Para a noite em que faltam palavras e para a conversa com as crianças que você não sabe como começar.</p>
-    <div class="fan">
-      <img src="livro/img/capa.jpg" alt="Capa do livro Quando o Coração Aperta">
-      <img src="baralho/img/capa.jpg" alt="Capa do baralho E agora, o que Deus pede?">
+    <div class="prods">
+      <article class="prod" style="--c:#3a4b99">
+        <span class="tag">PARA VOCÊ</span>
+        <img src="livro/img/capa.jpg" alt="Capa: Quando o Coração Aperta">
+        <h2>Quando o Coração Aperta</h2>
+        <p>40 orações bíblicas para a hora difícil.</p>
+        <ul><li>Ansiedade, casamento, culpa, luto e mais</li><li>Passagem, oração e frase para o dia</li><li>Páginas para escrever a sua oração</li></ul>
+        <p class="price">R$ 17,90</p>
+        <a class="btn" href="https://pay.hotmart.com/K108806973D">QUERO O LIVRO</a>
+        <a class="more" href="#livro">Ver por dentro ↓</a>
+      </article>
+      <article class="prod" style="--c:#c65a2c">
+        <span class="tag">PARA AS CRIANÇAS</span>
+        <img src="baralho/img/capa.jpg" alt="Capa: E agora, o que Deus pede?">
+        <h2>E agora, o que Deus pede?</h2>
+        <p>40 cartas ilustradas para conversar sobre a Bíblia.</p>
+        <ul><li>Situações de casa, escola, amigos e telas</li><li>A criança escolhe entre A e B</li><li>Com caixinha para imprimir e montar</li></ul>
+        <p class="price">R$ 18,90</p>
+        <a class="btn" href="https://pay.hotmart.com/M108807464M">QUERO O BARALHO</a>
+        <a class="more" href="#baralho">Ver por dentro ↓</a>
+      </article>
     </div>
-    <nav class="choose" aria-label="Escolha o material">
-      <a href="#livro" style="--c:#3a4b99"><small>PARA VOCÊ</small>Estou passando por um momento difícil</a>
-      <a href="#baralho" style="--c:#c65a2c"><small>PARA AS CRIANÇAS</small>Quero conversar sobre a Bíblia com elas</a>
-    </nav>
+    <div class="trust"><span>🔒 Pagamento pela Hotmart</span><span>💳 Pix, cartão ou boleto</span><span>✅ 7 dias de garantia</span></div>
   </div>
 </section>
 
