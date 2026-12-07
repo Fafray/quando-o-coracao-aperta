@@ -8,69 +8,78 @@
 <script defer src="../analytics.js"></script>
 <title>E agora, o que Deus pede? 40 cartas bíblicas para crianças</title>
 <meta name="description" content="Baralho para imprimir com 40 situações do dia a dia, escolhas, Bíblia e oração.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Crimson+Text:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="../assets/fonts/fonts-baralho.css">
 <style>
-:root{--night:#0e1440;--navy:#1d2456;--sun:#ffc93c;--paper:#faf6ec;--ink:#2c2a33;--green:#1f9d55}
+:root{--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:72px;--s9:96px;--s10:128px;--secao:clamp(72px,51.2px + 5.333vw,128px);--paper-forte:#ebe1c9;--borda:#e6dcc6;--sombra-1:0 1px 2px rgb(29 36 86/.06),0 4px 12px rgb(29 36 86/.06);--sombra-2:0 2px 4px rgb(29 36 86/.06),0 12px 28px rgb(29 36 86/.10);--sombra-3:0 4px 8px rgb(29 36 86/.08),0 24px 48px rgb(29 36 86/.16);--night:#0e1440;--navy:#1d2456;--sun:#ffc93c;--paper:#f3ecdc;--ink:#2c2a33;--green:#1f9d55}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font:400 19px/1.6 "Crimson Text",Georgia,serif}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.65 Inter,system-ui,sans-serif}
 h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.15;text-wrap:balance}
 h1{font-size:clamp(2.1rem,8vw,3.4rem)}
-h2{font-size:clamp(1.8rem,6vw,2.5rem);margin-bottom:16px}
-h3,.btn,.kicker,.bar,.chip,summary,.price{font-family:Montserrat,system-ui,sans-serif}
+h2{font-size:clamp(1.8rem,6vw,2.5rem);margin-bottom:var(--s4)}
+h3,.btn,.kicker,.bar,.chip,summary,.price{font-family:Inter,system-ui,sans-serif}
 img{max-width:100%;display:block}
-.bar{background:var(--sun);color:var(--night);text-align:center;font-weight:800;font-size:.8rem;padding:9px 16px}
-section{padding:54px 20px}
+.bar{background:var(--sun);color:var(--night);text-align:center;font-weight:800;font-size:.8rem;padding:var(--s3) var(--s4)}
+section{padding:var(--secao) var(--s5)}
 .wrap{max-width:720px;margin:0 auto}
 .center{text-align:center}
 .dark{background:radial-gradient(circle at 70% 0,#3b4a9a,var(--navy) 55%,var(--night));color:#fff}
 .dark h2 em,h1 em{font-style:normal;color:var(--sun)}
-.kicker{color:var(--sun);font-weight:800;letter-spacing:.35em;font-size:.72rem;margin-bottom:14px}
-.sub{font-size:1.25rem;margin:14px auto 0;max-width:30em}
-.hero{position:relative;max-width:440px;margin:26px auto;border-radius:20px;overflow:hidden;box-shadow:0 18px 50px #0008}
+.kicker{color:var(--sun);font-weight:800;letter-spacing:.35em;font-size:.72rem;margin-bottom:var(--s4)}
+.sub{font-size:1.12rem;margin:var(--s4) auto 0;max-width:32em}
+.hero{position:relative;max-width:440px;margin:var(--s7) auto;border-radius:20px;overflow:hidden;box-shadow:0 18px 50px #0008}
 .hero img{width:100%;animation:breathe 9s ease-in-out infinite alternate}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(215deg,transparent 30%,#ffc93c40 52%,transparent 70%);animation:glow 4s ease-in-out infinite alternate}
 @keyframes breathe{to{transform:scale(1.045)}}
 @keyframes glow{from{opacity:.15}to{opacity:1}}
-.btn{display:inline-block;background:var(--green);color:#fff;font-weight:800;font-size:1.1rem;text-decoration:none;border:0;border-radius:12px;padding:17px 34px;box-shadow:0 5px 0 #136b39;cursor:pointer}
+.btn{display:inline-block;background:var(--green);color:#fff;font-weight:800;font-size:1.1rem;text-decoration:none;border:0;border-radius:12px;padding:var(--s4) var(--s6);box-shadow:0 5px 0 #136b39;cursor:pointer}
 .btn:active{transform:translateY(4px);box-shadow:0 1px 0 #136b39}
 .btn:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-.small{font:400 .82rem/1.5 Montserrat,sans-serif;opacity:.8;margin-top:14px}
-.pains{list-style:none;display:grid;gap:10px;margin:22px 0}
-.pains li{background:#fff;border-left:6px solid var(--c,#3a4b99);border-radius:8px;padding:12px 18px;text-align:left;box-shadow:0 2px 10px #0000000d}
-.sample{background:#fff;border-radius:16px;padding:26px 22px;margin-top:22px;text-align:left;box-shadow:0 10px 34px #0000001a;border-top:7px solid #3a4b99}
-.sample h3{color:var(--navy);margin-bottom:10px}
-.sample .v{font-style:italic;border-left:4px solid #3a4b99;padding-left:14px;margin-bottom:16px}
-.sample .f{background:var(--navy);color:#fff;border-radius:10px;padding:14px 16px;margin-top:18px;font:600 .9rem/1.5 Montserrat,sans-serif}
-.pages{display:grid;grid-template-columns:minmax(0,320px);justify-content:center;gap:28px;margin-top:24px}
+.small{font:400 .82rem/1.5 Inter,system-ui,sans-serif;opacity:.8;margin-top:var(--s4)}
+.pains{list-style:none;display:grid;gap:var(--s4);margin:var(--s7) 0 var(--s6)}
+.pains li{background:#fff;border:1px solid var(--borda);border-left:6px solid var(--c,#3a4b99);border-radius:8px;padding:var(--s4) var(--s5);text-align:left;box-shadow:var(--sombra-1)}
+.sample{background:#fff;border-radius:16px;padding:var(--s6);margin-top:var(--s7);text-align:left;border:1px solid var(--borda);box-shadow:var(--sombra-2);border-top:7px solid #3a4b99}
+.sample h3{color:var(--navy);margin-bottom:var(--s3)}
+.sample .v{font-style:italic;border-left:4px solid #3a4b99;padding-left:var(--s4);margin-bottom:var(--s5)}
+.sample .f{background:var(--navy);color:#fff;border-radius:10px;padding:var(--s4) var(--s5);margin-top:var(--s5);display:flex;gap:var(--s3);align-items:flex-start;font:600 .9rem/1.5 Inter,system-ui,sans-serif}
+.pages{display:grid;grid-template-columns:minmax(0,320px);justify-content:center;gap:var(--s6);margin-top:var(--s7)}
 @media (min-width:620px){.pages{grid-template-columns:repeat(2,minmax(0,300px))}}
-.pages img{width:100%;border-radius:10px;box-shadow:0 8px 24px #00000030}
-figcaption{font:600 .8rem Montserrat,sans-serif;margin-top:10px}
-.themes{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:22px;text-align:left}
-.theme{background:var(--c);color:#fff;border-radius:14px;padding:16px 18px}
-.theme h3{font-size:1rem;margin-bottom:4px}
+.pages img{width:100%;border-radius:10px;box-shadow:var(--sombra-3)}
+figcaption{font:600 .8rem Inter,system-ui,sans-serif;margin-top:var(--s3)}
+.themes{display:grid;gap:var(--s4);grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:var(--s7);text-align:left}
+.theme{background:var(--c);color:#fff;border-radius:14px;padding:var(--s5);box-shadow:var(--sombra-1)}
+.theme h3{font-size:1rem;margin-bottom:var(--s2)}
 .theme p{font-size:1rem;line-height:1.45;opacity:.95}
-.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}
-.chip{background:#fff;border:2px solid var(--navy);border-radius:99px;padding:8px 18px;font-weight:600;font-size:.88rem}
-.offer{background:#fff;color:var(--ink);border-radius:22px;max-width:430px;margin:24px auto 0;padding:28px 22px;border:4px solid var(--sun)}
-.offer img{width:210px;margin:0 auto 18px;border-radius:12px}
-.offer ul{list-style:none;text-align:left;display:grid;gap:8px;margin:12px 0}
-.offer li{padding-left:28px;position:relative}
-.offer li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:var(--s3);justify-content:center;margin-top:var(--s7)}
+.chip{background:#fff;border:2px solid var(--navy);border-radius:99px;padding:var(--s2) var(--s4);font-weight:600;font-size:.88rem}
+.offer{background:#fff;color:var(--ink);border-radius:22px;max-width:430px;margin:var(--s7) auto 0;padding:var(--s6);border:4px solid var(--sun)}
+.offer img{width:210px;margin:0 auto var(--s5);border-radius:12px}
+.offer ul{list-style:none;text-align:center;display:grid;gap:var(--s3);margin:var(--s5) 0;font-size:.95rem}
+@media (max-width:480px){.offer{padding:var(--s6) var(--s5)}}
+.offer li{position:relative}
+.offer li::before{content:"";position:relative;display:inline-block;vertical-align:-.15em;margin-right:var(--s2);left:0;top:0;width:1.05em;height:1.05em;background:var(--green);-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%20fill%3D'none'%20stroke%3D'black'%20stroke-width%3D'2.5'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M20%206%209%2017l-5-5'%20%2F%3E%3C%2Fsvg%3E") no-repeat center/contain;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2024%2024'%20fill%3D'none'%20stroke%3D'black'%20stroke-width%3D'2.5'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M20%206%209%2017l-5-5'%20%2F%3E%3C%2Fsvg%3E") no-repeat center/contain}
 .price{font-weight:800;font-size:3.2rem;color:var(--navy);line-height:1.2}
 .offer .btn{width:100%}
-.format{font:600 .85rem/1.5 Montserrat,sans-serif;color:var(--navy);margin:6px 0}
-.note{min-height:1.4em;font:600 .85rem Montserrat,sans-serif;color:#b8402c;margin-top:12px}
-.badge{width:120px;height:120px;border-radius:50%;background:var(--sun);border:5px dashed var(--navy);margin:0 auto 18px;display:grid;place-content:center;font:400 2.4rem/1 Anton,sans-serif;color:var(--navy);text-align:center}
-.badge small{font:800 .65rem Montserrat,sans-serif}
-details{background:#fff;border-radius:12px;padding:14px 18px;margin-top:12px;box-shadow:0 2px 10px #0000000d}
+.format{font:600 .85rem/1.5 Inter,system-ui,sans-serif;color:var(--navy);margin:var(--s2) 0}
+.note{min-height:1.4em;font:600 .85rem Inter,system-ui,sans-serif;color:#b8402c;margin-top:var(--s3)}
+.selo-7{display:block;width:clamp(152px,136px + 4.5vw,208px);height:auto;margin:0 auto var(--s5);filter:drop-shadow(0 8px 16px rgb(29 36 86/.18)) drop-shadow(0 2px 4px rgb(29 36 86/.12))}
+details{background:#fff;border-radius:12px;padding:var(--s4) var(--s5);margin-top:var(--s3);border:1px solid var(--borda);box-shadow:var(--sombra-1)}
+h2+details{margin-top:var(--s7)}
+.ic{width:1.15em;height:1.15em;flex:none}.sample .f .ic{color:var(--sun);margin-top:.15em}
 summary{cursor:pointer;font-weight:600;font-size:.95rem}
-details p{margin-top:8px}
-footer{background:var(--night);color:#fff;text-align:center;padding:30px 20px;font:400 .8rem/1.8 Montserrat,sans-serif}
+details p{margin-top:var(--s2)}
+footer{background:var(--night);color:#fff;text-align:center;padding:var(--s7) var(--s5);font:400 .8rem/1.8 Inter,system-ui,sans-serif}
 footer a{color:var(--sun)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero img,.hero::after{animation:none}}
+/* Quebras de linha: sem linha manca (rodada 6) */
+.center p,.wrap>p,h1,h2,h3,li,figcaption,summary,small,.lead,.sub,.hero p,.prod p,.theme p,.how,.format,.f,.steps div,footer p{text-wrap:balance}
+p{text-wrap:pretty}
+h1 em{display:block}
+.nw{white-space:nowrap}
+.btn,.price{white-space:nowrap}
+@media (max-width:360px){.price,.hero .prod .price{font-size:2.25rem}}
 </style>
-<style>.pages img{height:auto}.mold{width:100%;max-width:560px;margin:24px auto 0;border-radius:12px;box-shadow:0 8px 24px #00000030;background:#fff}</style>
+<style>.pages img{height:auto}.mold{width:100%;max-width:560px;margin:var(--s7) auto 0;border-radius:12px;box-shadow:var(--sombra-3);background:#fff}</style>
 </head>
 <body>
 <div class="bar">BARALHO DIGITAL PARA IMPRIMIR · EM CASA OU NA CLASSE</div>
@@ -85,7 +94,7 @@ footer a{color:var(--sun)}
 <h2>“Por que isso é errado?”</h2>
 <p>Explicar com sermão cansa rápido. Com um desenho e uma situação que ela conhece, a criança se vê na história, escolhe o que faria e explica o porquê.</p>
 </div></section>
-<section class="center" style="background:#f2e9d4"><div class="wrap">
+<section class="center" style="background:var(--paper-forte)"><div class="wrap">
 <h2>Veja as cartas</h2>
 <p>Cada carta traz o que aconteceu, o que Deus ensina, as opções A e B e uma oração.</p>
 <div class="pages"><figure><img src="img/carta1.jpg" alt="Carta Só mais um pouquinho" width="520"><figcaption>Em casa</figcaption></figure><figure><img src="img/carta2.jpg" alt="Carta O aluno novo" width="520"><figcaption>Na escola</figcaption></figure><figure><img src="img/carta3.jpg" alt="Carta A minha bicicleta" width="520"><figcaption>Com os amigos</figcaption></figure><figure><img src="img/carta4.jpg" alt="Carta Segredo com estranho" width="520"><figcaption>Nas telas</figcaption></figure></div>
@@ -94,7 +103,7 @@ footer a{color:var(--sun)}
 <h2>5 temas, 40 cartas</h2>
 <div class="themes"><div class="theme" style="--c:#b9512f"><h3>Em casa</h3><p>Obedecer, repartir, contar a verdade.</p></div><div class="theme" style="--c:#2f6fb5"><h3>Na escola</h3><p>Cola na prova, aluno novo, apelidos.</p></div><div class="theme" style="--c:#2f8a5f"><h3>Com os amigos</h3><p>Segredos, brigas, perdão.</p></div><div class="theme" style="--c:#7a57b0"><h3>No coração</h3><p>Medo, raiva, vontade de desistir.</p></div><div class="theme" style="--c:#8f6d1c"><h3>Nas telas</h3><p>Estranhos, tempo de tela, mensagens maldosas.</p></div></div>
 </div></section>
-<section class="center" style="background:#f2e9d4"><div class="wrap">
+<section class="center" style="background:var(--paper-forte)"><div class="wrap">
 <h2>Com caixinha para montar</h2>
 <p>O arquivo traz instruções de impressão e o molde da caixa, com passo a passo.</p>
 <img class="mold" src="img/caixa.jpg" alt="Molde da caixinha do baralho">
@@ -107,12 +116,12 @@ footer a{color:var(--sun)}
 <ul><li>40 cartas ilustradas em 5 temas</li><li>Cartas de 9,2 × 13 cm, 4 por folha A4</li><li>Instruções de impressão e de uso</li><li>Molde da caixinha para montar</li></ul>
 <p class="price">R$ 18,90</p>
 <p class="format">Arquivo em PDF · acesso por e-mail assim que o pagamento é confirmado</p>
-<p style="margin-bottom:16px">Pix, cartão ou boleto</p>
+<p style="margin-bottom:var(--s5)">Pix, cartão ou boleto</p>
 <a class="btn" href="https://pay.hotmart.com/M108807464M?checkoutMode=10">QUERO O MEU BARALHO</a>
 </div></div></section>
-<section class="center"><div class="wrap"><div class="badge">7<small>DIAS DE<br>GARANTIA</small></div>
+<section class="center"><div class="wrap"><picture><source srcset="../assets/img/selo-garantia-7-dias.webp" type="image/webp"><img class="selo-7" src="../assets/img/selo-garantia-7-dias.png" alt="Selo de satisfação garantida: 7 dias ou seu dinheiro de volta" width="400" height="400" loading="lazy" decoding="async"></picture>
 <h2>Veja com calma</h2><p>Se o material não for para você, peça o reembolso pela Hotmart em até 7 dias depois da compra.</p></div></section>
-<section style="background:#f2e9d4"><div class="wrap">
+<section style="background:var(--paper-forte)"><div class="wrap">
 <h2 class="center">Perguntas frequentes</h2>
 <details><summary>As cartas chegam pelos Correios?</summary><p>Não. É um arquivo PDF para você imprimir.</p></details>
 <details><summary>Que papel eu uso?</summary><p>Cartolina branca ou offset A4, de 180 a 240 g/m². Veja o máximo que a sua impressora aceita, ou leve a uma gráfica rápida.</p></details>
@@ -120,8 +129,8 @@ footer a{color:var(--sun)}
 <details><summary>É de alguma igreja específica?</summary><p>Não representa uma denominação. As passagens são paráfrases curtas; leiam também na Bíblia da família.</p></details>
 </div></section>
 <section class="dark center"><div class="wrap"><h2>A próxima conversa pode começar <em>por uma carta</em></h2>
-<p style="margin-top:22px"><a class="btn" href="#oferta">QUERO O BARALHO</a></p></div></section>
-<footer>Vivendo da Bíblia · <a href="https://www.instagram.com/vivendodabiblia/">@vivendodabiblia</a><br><a href="../">Ver todos os materiais</a><p style="font-size:.75rem;opacity:.75;margin-top:10px">Este site usa o Google Analytics e o PostHog, com cookies, para contar visitas e cliques.</p>
+<p style="margin-top:var(--s6)"><a class="btn" href="#oferta">QUERO O BARALHO</a></p></div></section>
+<footer>Vivendo da Bíblia · <a href="https://www.instagram.com/vivendodabiblia/">@vivendodabiblia</a><br><a href="../">Ver todos os materiais</a><p style="font-size:.75rem;opacity:.75;margin-top:var(--s4)">Este site usa o Google Analytics e o PostHog, com cookies, para contar visitas e cliques.</p>
 </footer>
 </body>
 </html>
